@@ -5488,28 +5488,31 @@ DX要素： 複数機種のロボットによる食道がん手術`,
     prefecture: "東京都",
     university: "がん研有明病院",
     name: "食道外科",
-    tags: ["ロボット支援手術", "ロボット食道手術"],
-    latestActivity: "食道がんのロボット支援手術を2020年に開始し、250例超を実施",
-    headline: "2020年に食道がんのロボット手術を開始し、これまでに250例を超える症例に実施。",
+    tags: ["ロボット支援手術", "ロボット食道手術", "胸腔鏡手術", "低侵襲手術"],
+    latestActivity: "食道がんのロボット支援手術を2020年に開始。胸腔内吻合やリンパ節郭清に活用",
+    headline: "がん研有明病院 食道外科：2020年から食道がんロボット支援手術を実施",
     description: `■ 診療科の紹介
-がん研有明病院 食道外科は、食道がんの外科治療を担う診療科です。病院のロボット支援手術の歩みの中で、2020年にロボット手術を開始した診療科の一つです。
+がん研有明病院 食道外科は、食道がんの外科治療を担う診療科である。食道外科医、内視鏡医、腫瘍内科医、放射線治療医による食道カンファレンスで治療方針を検討し、胸腔鏡や腹腔鏡、ロボットを用いた低侵襲手術を行っている。2013年からは多職種による食道がん周術期管理チーム（ペリカン）で手術前後の管理を行っている。
 
 ■ DX・テクノロジーの取り組み
-
-【Robotic Esophageal Surgery】
-公式サイトの診療科コメントによれば、当科は2020年よりロボット手術を開始し、これまでに250例を超える患者さんに安全に施行してきました。拡大視によるリンパ節郭清や、胸腔内吻合などの縫合操作にロボット支援手術が活用されています。
+【食道がんロボット支援手術】
+食道外科では、胸腔鏡手術の経験を経て2020年からロボット手術を開始した。近年はほぼ全例にロボットを含む胸腔鏡または腹腔鏡を用いた手術を行い、胸腔内吻合などの縫合操作や、上縦隔のリンパ節郭清にロボット支援手術を活用している。
 
 ■ 実績・スタッツ
-正式名称： がん研有明病院 食道外科
-主な領域： 食道がん
-導入・活用技術： ロボット支援手術
-DX要素： 食道がん手術へのロボット支援手術の導入と症例集積`,
+正式名称：がん研有明病院 食道外科
+主な領域：食道がん
+導入・活用技術：ロボット支援手術、胸腔鏡手術、腹腔鏡手術
+ロボット手術：2020年開始
+食道切除手術：2024年140例、うちロボット支援下59例（42％）`,
     officialWebsite: {
       label: "がん研有明病院 中央手術部「ロボット支援手術について」",
       url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html"
     },
     references: [
-      { label: "がん研有明病院 中央手術部「ロボット支援手術について」", url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html"},
+      { label: "がん研有明病院 中央手術部「ロボット支援手術について」", url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html" },
+      { label: "がん研有明病院「食道がん」", url: "https://www.jfcr.or.jp/hospital/cancer/type/esophagus.html" },
+      { label: "がん研有明病院 食道外科「診療科の特徴」", url: "https://www.jfcr.or.jp/hospital/department/clinic/disease/gastro/gastrosurgery/esophageal/feature.html" },
+      { label: "がん研有明病院 食道外科「診療実績」", url: "https://www.jfcr.or.jp/hospital/department/clinic/disease/gastro/gastrosurgery/esophageal/achievement.html" },
     ],
   },
   {
