@@ -5521,28 +5521,29 @@ DX要素： 複数機種のロボットによる食道がん手術`,
     prefecture: "東京都",
     university: "がん研有明病院",
     name: "胃外科",
-    tags: ["ロボット支援手術", "da Vinci SP", "ロボット胃がん手術"],
-    latestActivity: "ダビンチSPを含む複数機種で、標準的な胃切除から機能温存手術までロボット支援下で実施",
-    headline: "2019年にロボット支援下胃切除術を開始し、現在は胃切除の多くをロボットで実施。",
+    tags: ["ロボット支援手術", "da Vinci SP", "ロボット胃がん手術", "機能温存手術"],
+    latestActivity: "ロボット支援下胃切除術は2019年1月から2024年12月までに600例以上を実施",
+    headline: "がん研有明病院 胃外科：2019年1月からロボット支援下胃切除術を実施",
     description: `■ 診療科の紹介
-がん研有明病院 胃外科は、胃がんの外科治療を担う診療科です。2019年からロボット支援下胃切除術に取り組んでいます。
+がん研有明病院 胃外科は、胃がんの外科治療を担う診療科である。外科・内視鏡科・化学療法科によるカンファレンスを毎週行い、標準的な胃切除から、胃亜全摘術や噴門側胃切除術による胃温存を目指した機能温存手術までを行っている。診断時に切除不能とされた症例でも、薬物治療の後に切除可能となった場合には手術を検討する。
 
 ■ DX・テクノロジーの取り組み
-
-【Robotic Gastrectomy】
-公式サイトの診療科コメントによれば、当科は2019年よりロボット支援下胃切除術に取り組み、現在では胃切除の多くをロボット支援下で行っています。単孔式に対応するダビンチSPを含む複数の機種を備え、標準的な胃切除から機能温存手術まで対応しています。
+【ロボット支援下胃切除術】
+胃外科では2019年1月からロボット支援下胃切除術を開始し、2024年12月までに600例以上を実施した。単孔式に対応するダビンチSPを含む複数の機種を用い、病状に応じて術式とアプローチを選択している。日本内視鏡外科学会の認定するロボット支援手術認定プロクター（胃）が在籍している。
 
 ■ 実績・スタッツ
-正式名称： がん研有明病院 胃外科
-主な領域： 胃がん
-導入・活用技術： ロボット支援下胃切除術（ダビンチSPを含む複数機種）
-DX要素： 胃切除のロボット支援手術への移行と複数機種の運用`,
+正式名称：がん研有明病院 胃外科
+主な領域：胃がん
+導入・活用技術：ロボット支援下胃切除術（ダビンチSPを含む複数機種）、機能温存手術
+ロボット支援下胃切除術：2019年1月開始、2024年12月までに600例以上`,
     officialWebsite: {
       label: "がん研有明病院 中央手術部「ロボット支援手術について」",
       url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html"
     },
     references: [
-      { label: "がん研有明病院 中央手術部「ロボット支援手術について」", url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html"},
+      { label: "がん研有明病院 中央手術部「ロボット支援手術について」", url: "https://www.jfcr.or.jp/hospital/department/clinic/central/surgical_operation_sernice/robot.html" },
+      { label: "がん研有明病院「ロボット支援下手術｜胃がん」", url: "https://www.jfcr.or.jp/hospital/cancer/type/stomach/006.html" },
+      { label: "がん研有明病院 胃外科「診療科の特徴」", url: "https://www.jfcr.or.jp/hospital/department/clinic/disease/gastro/gastrosurgery/gastric/feature.html" },
     ],
   },
   {
