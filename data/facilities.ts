@@ -5684,31 +5684,30 @@ DX要素： 食道がん手術へのロボット支援手術の導入`,
     university: "静岡がんセンター",
     name: "大腸外科",
     tags: ["ロボット支援手術", "ロボット支援下大腸手術"],
-    latestActivity: "直腸がん・結腸がんの手術の多くをロボット支援下で実施",
-    headline: "病院のロボット導入の起点となった診療科で、ほとんどの手術をロボット支援で実施。",
+    latestActivity: "大腸がんに対するロボット支援手術は2025年12月までに約3000例を実施",
+    headline: "静岡がんセンター 大腸外科：2011年から直腸がんロボット手術、2025年12月まで約3000例",
     description: `■ 診療科の紹介
-静岡がんセンター 大腸外科は、結腸がん・直腸がんの外科治療を担う診療科です。静岡がんセンターのロボット支援手術は、当初大腸外科から導入が始まりました。
+静岡がんセンター 大腸外科は、結腸がん・直腸がんの外科治療を担う診療科である。2011年に直腸がんに対するロボット手術を自由診療として導入し、2018年からは直腸がんロボット手術が保険診療として実施可能となった。
 
 ■ DX・テクノロジーの取り組み
-
-【Robotic Colorectal Surgery】
-公式サイトによれば、当科ではほとんどの手術がロボット支援で行われています。直腸がん・結腸がんが実施対象疾患に明記され、腹腔鏡下直腸切除術、結腸悪性腫瘍切除術などが対象術式として掲載されています。
-
-当科単独の機種・症例数は公表されていません（台数や年間件数は病院全体の数字です）。
+【大腸がんロボット支援手術】
+大腸外科における大腸がんに対するロボット支援手術は、2025年12月までに約3000例を実施した。2025年1月から12月のロボット手術は491件である。対象術式として腹腔鏡下直腸切除術などの直腸手術と腹腔鏡下結腸悪性腫瘍切除術が挙げられている（2026年4月時点）。結腸がんに対するロボット支援下結腸切除術については、安全性に関する他施設共同研究も行われている。ロボット支援手術認定プロクターが在籍している。
 
 ■ 実績・スタッツ
-正式名称： 静岡がんセンター 大腸外科
-主な領域： 結腸がん、直腸がん
-導入・活用技術： ロボット支援手術（ダ・ヴィンチ）
-DX要素： 大腸がん手術のロボット支援手術への移行`,
+正式名称：静岡がんセンター 大腸外科
+主な領域：結腸がん、直腸がん
+導入・活用技術：ロボット支援手術（ダ・ヴィンチ）
+ロボット支援手術：2011年導入、2025年12月までに約3000例（2025年は491件）`,
     officialWebsite: {
       label: "静岡がんセンター「ロボット支援手術（da Vinci／hinotori）」",
       url: "https://www.scchr.jp/ideal-care/minimally-ope/robotic-surgery.html"
     },
     references: [
-      { label: "静岡がんセンター「ロボット支援手術（da Vinci／hinotori）」", url: "https://www.scchr.jp/ideal-care/minimally-ope/robotic-surgery.html"},
-      { label: "静岡がんセンター「ロボット支援手術が年間1,000件を超えました」（2025年5月29日）", url: "https://www.scchr.jp/news/20250529-2.html"},
-      { label: "静岡がんセンター「診療科一覧」", url: "https://www.scchr.jp/division/index.html"},
+      { label: "静岡がんセンター「ロボット支援手術（da Vinci／hinotori）」", url: "https://www.scchr.jp/ideal-care/minimally-ope/robotic-surgery.html" },
+      { label: "静岡がんセンター「大腸外科について」", url: "https://www.scchr.jp/division/colorectal_surgery/about.html" },
+      { label: "静岡がんセンター 大腸外科「研究活動」", url: "https://www.scchr.jp/division/colorectal_surgery/research.html" },
+      { label: "静岡がんセンター 大腸外科「主な診断方法・治療方法・手術件数」", url: "https://www.scchr.jp/division/colorectal_surgery/treatment_results.html" },
+      { label: "静岡がんセンター「診療科一覧」", url: "https://www.scchr.jp/division/index.html" },
     ],
   },
   {
